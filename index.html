@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f4e9">
+  <meta name="description" content="A story-driven milk safety adventure for curious food detectives.">
+  <title>MilkQuest — The Missing Milk Report</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Nunito:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="game.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="MilkQuest home"><span class="brand-mark">✦</span> milk<span>quest</span></a>
+    <div class="top-meta"><span class="case-label">FIELD CASE <b>01</b></span><span class="score-pill">★ <b id="score">0</b> pts</span></div>
+  </header>
+
+  <main class="shell">
+    <section class="intro-row">
+      <div><p class="eyebrow"><span class="live-dot"></span> FOOD SAFETY FIELD FILES</p><h1>The Missing<br class="mobile-break"> Milk Report</h1><p class="subhead">A little science. A big responsibility. Ready, Doctor?</p></div>
+      <div class="case-stamp"><span>YOUR FIRST</span><strong>FIELD<br>MISSION</strong><span>⟡ NO. 001 ⟡</span></div>
+    </section>
+
+    <nav class="progress" aria-label="Mission progress">
+      <div class="progress-line"><i id="progress-fill"></i></div>
+      <button class="step active" data-stage="briefing"><span class="step-icon">✉</span><span>Briefing</span></button>
+      <button class="step" data-stage="farm"><span class="step-icon">⌂</span><span>Farm</span></button>
+      <button class="step" data-stage="sample"><span class="step-icon">◉</span><span>Sample</span></button>
+      <button class="step" data-stage="lab"><span class="step-icon">⚗</span><span>Lab</span></button>
+      <button class="step" data-stage="report"><span class="step-icon">▤</span><span>Report</span></button>
+    </nav>
+
+    <section class="game-card" aria-live="polite">
+      <div id="scene" class="scene scene-briefing"></div>
+      <div id="story" class="story-panel"></div>
+    </section>
+    <footer><span>✦ LEARN BY DOING</span><span>Milk safety is a team effort.</span><span class="footer-mark">MQ / 01</span></footer>
+  </main>
+</body>
+</html>
